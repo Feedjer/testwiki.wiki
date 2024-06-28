@@ -1,3 +1,3 @@
 **test**
 
-*[trest] (https://github.com/Feedjer/testwiki/wiki)
+* [trest](https://github.com/Feedjer/testwiki/wiki)
